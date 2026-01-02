@@ -32,10 +32,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# Angular
-frontend/.angular/
-frontend/dist/
-frontend/.sass-cache/
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env*.local
 
 # IDE
 .vscode/
